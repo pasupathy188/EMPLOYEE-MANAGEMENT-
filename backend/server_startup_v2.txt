@@ -1,0 +1,138 @@
+[2026-01-17T07:59:20.239Z] ----------------------------------------
+[2026-01-17T07:59:20.242Z] Server process starting...
+[2026-01-17T07:59:20.244Z] Environment variables loaded.
+[2026-01-17T07:59:20.633Z] CRITICAL: Uncaught Exception: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+[2026-01-17T07:59:20.634Z] Error: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1504:12)
+    at require (node:internal/modules/helpers:152:16)
+    at Object.<anonymous> (C:\Employee Management\backend\middleware\upload.js:1:16)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+[2026-01-17T08:04:48.540Z] ----------------------------------------
+[2026-01-17T08:04:48.546Z] Server process starting...
+[2026-01-17T08:04:48.554Z] Environment variables loaded.
+[2026-01-17T08:04:49.080Z] CRITICAL: Uncaught Exception: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+[2026-01-17T08:04:49.081Z] Error: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1504:12)
+    at require (node:internal/modules/helpers:152:16)
+    at Object.<anonymous> (C:\Employee Management\backend\middleware\upload.js:1:16)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+[2026-01-17T08:09:01.194Z] ----------------------------------------
+[2026-01-17T08:09:01.197Z] Server process starting...
+[2026-01-17T08:09:01.200Z] Environment variables loaded.
+[2026-01-17T08:09:01.644Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-17T08:09:01.698Z] ✅ Connected to MongoDB successfully
+[2026-01-17T08:09:01.699Z] 📊 Database: employee_management
+[2026-01-17T08:09:01.703Z] 🚀 Server is running on port 5000
+[2026-01-17T08:09:01.704Z] 🌐 API: http://localhost:5000/api
+[2026-01-17T08:09:02.064Z] ----------------------------------------
+[2026-01-17T08:09:02.073Z] Server process starting...
+[2026-01-17T08:09:02.078Z] Environment variables loaded.
+[2026-01-17T08:09:02.856Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-17T08:09:02.972Z] ✅ Connected to MongoDB successfully
+[2026-01-17T08:09:02.974Z] 📊 Database: employee_management
+[2026-01-17T08:09:02.982Z] CRITICAL: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+[2026-01-17T08:09:02.985Z] Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\Employee Management\backend\node_modules\express\lib\application.js:635:24)
+    at C:\Employee Management\backend\server.js:70:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[2026-01-17T08:12:04.608Z] ----------------------------------------
+[2026-01-17T08:12:04.611Z] Server process starting...
+[2026-01-17T08:12:04.614Z] Environment variables loaded.
+[2026-01-17T08:12:04.953Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-17T08:12:05.009Z] ✅ Connected to MongoDB successfully
+[2026-01-17T08:12:05.010Z] 📊 Database: employee_management
+[2026-01-17T08:12:05.015Z] CRITICAL: Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+[2026-01-17T08:12:05.019Z] Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\Employee Management\backend\node_modules\express\lib\application.js:635:24)
+    at C:\Employee Management\backend\server.js:70:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[2026-01-17T08:13:42.919Z] ----------------------------------------
+[2026-01-17T08:13:42.923Z] Server process starting...
+[2026-01-17T08:13:42.929Z] Environment variables loaded.
+[2026-01-17T08:13:43.363Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-17T08:13:43.424Z] ✅ Connected to MongoDB successfully
+[2026-01-17T08:13:43.426Z] 📊 Database: employee_management
+[2026-01-17T08:13:43.431Z] 🚀 Server is running on port 5000
+[2026-01-17T08:13:43.433Z] 🌐 API: http://localhost:5000/api
+[2026-01-17T08:37:27.267Z] ----------------------------------------
+[2026-01-17T08:37:27.270Z] Server process starting...
+[2026-01-17T08:37:27.273Z] Environment variables loaded.
+[2026-01-17T08:37:27.705Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-17T08:37:27.758Z] ✅ Connected to MongoDB successfully
+[2026-01-17T08:37:27.759Z] 📊 Database: employee_management
+[2026-01-17T08:37:27.765Z] 🚀 Server is running on port 5000
+[2026-01-17T08:37:27.766Z] 🌐 API: http://localhost:5000/api
+[2026-01-19T03:26:21.122Z] ----------------------------------------
+[2026-01-19T03:26:21.128Z] Server process starting...
+[2026-01-19T03:26:21.132Z] Environment variables loaded.
+[2026-01-19T03:26:21.866Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-19T03:26:21.950Z] ✅ Connected to MongoDB successfully
+[2026-01-19T03:26:21.952Z] 📊 Database: employee_management
+[2026-01-19T03:26:21.959Z] 🚀 Server is running on port 5000
+[2026-01-19T03:26:21.960Z] 🌐 API: http://localhost:5000/api
+[2026-01-19T03:39:22.236Z] ----------------------------------------
+[2026-01-19T03:39:22.240Z] Server process starting...
+[2026-01-19T03:39:22.245Z] Environment variables loaded.
+[2026-01-19T03:39:22.721Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-19T03:39:22.792Z] ✅ Connected to MongoDB successfully
+[2026-01-19T03:39:22.793Z] 📊 Database: employee_management
+[2026-01-19T03:39:22.798Z] 🚀 Server is running on port 5000
+[2026-01-19T03:39:22.800Z] 🌐 API: http://localhost:5000/api
+[2026-01-19T07:42:24.785Z] ----------------------------------------
+[2026-01-19T07:42:24.788Z] Server process starting...
+[2026-01-19T07:42:24.791Z] Environment variables loaded.
+[2026-01-19T07:42:25.224Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-19T07:42:25.293Z] ✅ Connected to MongoDB successfully
+[2026-01-19T07:42:25.294Z] 📊 Database: employee_management
+[2026-01-19T07:42:25.299Z] 🚀 Server is running on port 5000
+[2026-01-19T07:42:25.300Z] 🌐 API: http://localhost:5000/api
+[2026-01-19T10:32:17.004Z] ----------------------------------------
+[2026-01-19T10:32:17.007Z] Server process starting...
+[2026-01-19T10:32:17.010Z] Environment variables loaded.
+[2026-01-19T10:32:17.466Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-01-19T10:32:17.517Z] ✅ Connected to MongoDB successfully
+[2026-01-19T10:32:17.518Z] 📊 Database: employee_management
+[2026-01-19T10:32:17.529Z] 🚀 Server is running on port 5000
+[2026-01-19T10:32:17.530Z] 🌐 API: http://localhost:5000/api
+[2026-04-10T13:14:40.259Z] ----------------------------------------
+[2026-04-10T13:14:40.267Z] Server process starting...
+[2026-04-10T13:14:40.271Z] Environment variables loaded.
+[2026-04-10T13:14:41.371Z] Attempting to connect to MongoDB at: mongodb://localhost:27017/employee_management
+[2026-04-10T13:14:41.498Z] ✅ Connected to MongoDB successfully
+[2026-04-10T13:14:41.500Z] 📊 Database: employee_management
+[2026-04-10T13:14:41.510Z] 🚀 Server is running on port 5000
+[2026-04-10T13:14:41.512Z] 🌐 API: http://localhost:5000/api

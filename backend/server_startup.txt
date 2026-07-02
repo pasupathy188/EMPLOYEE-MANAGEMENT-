@@ -1,0 +1,23 @@
+[2026-01-17T07:57:07.500Z] ----------------------------------------
+[2026-01-17T07:57:07.868Z] Server process starting...
+[2026-01-17T07:57:07.872Z] Environment variables loaded.
+[2026-01-17T07:57:08.107Z] CRITICAL: Uncaught Exception: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+[2026-01-17T07:57:08.108Z] Error: Cannot find module 'multer'
+Require stack:
+- C:\Employee Management\backend\middleware\upload.js
+- C:\Employee Management\backend\routes\employees.js
+- C:\Employee Management\backend\server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1504:12)
+    at require (node:internal/modules/helpers:152:16)
+    at Object.<anonymous> (C:\Employee Management\backend\middleware\upload.js:1:16)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
